@@ -1,0 +1,13 @@
+# Directorios de entornos virtuales y caches de Python.
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Directorios de control de versiones
+.git
+.gitignore
+
+# Directorios de seguimiento de MLOps. 
+# El modelo final debe cargarse desde el Model Registry, no desde esta carpeta.
+mlruns/
