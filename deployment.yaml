@@ -1,0 +1,36 @@
+# deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: iris-classifier-deployment
+  labels:
+    app: iris-classifier
+spec:
+  replicas: 2 # Queremos 2 instancias de nuestro microservicio para alta disponibilidad
+  selector:
+    matchLabels:
+      app: iris-classifier
+  template:
+    metadata:
+      labels:
+        app: iris-classifier
+    spec:
+      containers:
+      - name: iris-classifier-container
+        # 1. Este valor sera reemplazado por la Pipeline de Azure DevOps
+        #    con la ruta completa de tu ACR y el tag de la imagen.
+        image: REPLACE_IMAGE_PATH_ACR/iris-fastapi-service:$(Build.BuildId) 
+        ports:
+        - containerPort: 80 # El puerto EXPONE 80 de tu Dockerfile
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: iris-classifier-service
+spec:
+  type: LoadBalancer # Usa un LoadBalancer para exponer el servicio publicamente
+  ports:
+  - port: 80 # Puerto externo
+    targetPort: 80 # Puerto interno del contenedor
+  selector:
+    app: iris-classifier
