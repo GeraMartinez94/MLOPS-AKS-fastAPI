@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Gera/Desktop/python_MLOPS_/mlops-aks-fastapi/mlruns/849478404676755689/models/m-3dab3be7ab38483c8e8d3e9a45f0f8a0/artifacts
+creation_timestamp: 1764303082513
+experiment_id: '849478404676755689'
+last_updated_timestamp: 1764303095684
+model_id: m-3dab3be7ab38483c8e8d3e9a45f0f8a0
+model_type: null
+name: iris_model
+source_run_id: c9fcd11a2f2449208f83578b22770ba2
+status: 2
+status_message: null

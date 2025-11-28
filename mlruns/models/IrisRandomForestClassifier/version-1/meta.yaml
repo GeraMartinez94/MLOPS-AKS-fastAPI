@@ -1,0 +1,15 @@
+creation_timestamp: 1764303095778
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1764303095778
+model_id: m-3dab3be7ab38483c8e8d3e9a45f0f8a0
+name: IrisRandomForestClassifier
+run_id: c9fcd11a2f2449208f83578b22770ba2
+run_link: null
+source: models:/m-3dab3be7ab38483c8e8d3e9a45f0f8a0
+status: READY
+status_message: null
+storage_location: file:///C:/Users/Gera/Desktop/python_MLOPS_/mlops-aks-fastapi/mlruns/849478404676755689/models/m-3dab3be7ab38483c8e8d3e9a45f0f8a0/artifacts
+user_id: null
+version: 1

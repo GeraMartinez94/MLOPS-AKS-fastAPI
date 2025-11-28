@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Gera/Desktop/python_MLOPS_/mlops-aks-fastapi/mlruns/849478404676755689/c9fcd11a2f2449208f83578b22770ba2/artifacts
+end_time: 1764303095873
+entry_point_name: ''
+experiment_id: '849478404676755689'
+lifecycle_stage: active
+run_id: c9fcd11a2f2449208f83578b22770ba2
+run_name: RandomForest_Iris_Classifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764303081777
+status: 3
+tags: []
+user_id: Gera
